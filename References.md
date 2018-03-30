@@ -1,2 +1,2 @@
 Links to sites with information on the libraries or maybe special CSS you’re using:
-[30 JavaScript frameworks and libraries to check out in 2017](https://getflywheel.com/layout/javascript-frameworks-libraries-2017/)
+* [30 JavaScript frameworks and libraries to check out in 2017](https://getflywheel.com/layout/javascript-frameworks-libraries-2017/)
